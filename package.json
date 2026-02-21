@@ -1,0 +1,20 @@
+{
+  "name": "watchwrestling-addon",
+  "version": "0.1.0",
+  "description": "Stremio addon for WatchWrestling",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [
+    "stremio",
+    "addon",
+    "wrestling",
+    "watchwrestling"
+  ],
+  "author": "Prakash Sahu <pk484442@gmail.com>",
+  "license": "MIT",
+  "dependencies": {
+    "stremio-addon-sdk": "^1.6.10"
+  }
+}
